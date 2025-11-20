@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  background-color: #222020;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  color: #222020;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // Animated background gradient using SASS/SCSS
+  $gradient-colors: ("#091E3A", "#2F80ED", "#2D9EE0");
+  $animation-duration: 5s;
+  $gradient-angle: 90deg;
+
+  background: linear-gradient(90deg, #091e3a, #2f80ed, #2d9ee0);
+  background-size: 400% 400%;
+  animation: gradientShift $animation-duration ease infinite;
+
+  @keyframes gradientShift {
+    0% {
+      background-position: 0% 50%;
+    }
+    25% {
+      background-position: 100% 50%;
+    }
+    50% {
+      background-position: 100% 100%;
+    }
+    75% {
+      background-position: 0% 100%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  .card {
+    overflow: hidden;
+    position: relative;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 570px;
+    width: 470px;
+    border-radius: 20px;
+    background-color: #aba9a9;
+    // Animated background gradient using SASS/SCSS
+    $gradient-colors: ("#9400D3", "#4B0082");
+    $animation-duration: 4s;
+    $gradient-angle: 90deg;
+
+    background: linear-gradient(90deg, #9400d3, #4b0082);
+    background-size: 400% 400%;
+    animation: gradientShift $animation-duration ease infinite;
+
+    @keyframes gradientShift {
+      0% {
+        background-position: 0% 50%;
+      }
+      25% {
+        background-position: 100% 50%;
+      }
+      50% {
+        background-position: 100% 100%;
+      }
+      75% {
+        background-position: 0% 100%;
+      }
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    img {
+      border-radius: 10px;
+      height: 65%;
+      width: 70%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    i {
+      background: url(https://i.pinimg.com/736x/c3/c9/b6/c3c9b62b3c711f716244dfbfc792452e.jpg);
+      -webkit-background-clip: text;
+      background-position: center;
+      overflow: hidden;
+      color: transparent;
+      font-size: 120px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      display: none;
+      transform: translate(-50%, -50%) scale(1);
+    }
+  }
+}

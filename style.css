@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #222020;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  color: #222020;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #091e3a, #2f80ed, #2d9ee0);
+  background-size: 400% 400%;
+  animation: gradientShift 5s ease infinite;
+}
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  25% {
+    background-position: 100% 50%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  75% {
+    background-position: 0% 100%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+main .card {
+  overflow: hidden;
+  position: relative;
+  gap: 20px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 570px;
+  width: 470px;
+  border-radius: 20px;
+  background-color: #aba9a9;
+  background: linear-gradient(90deg, #9400d3, #4b0082);
+  background-size: 400% 400%;
+  animation: gradientShift 4s ease infinite;
+}
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  25% {
+    background-position: 100% 50%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  75% {
+    background-position: 0% 100%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+main .card img {
+  border-radius: 10px;
+  height: 65%;
+  width: 70%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+main .card i {
+  background: url(https://i.pinimg.com/736x/c3/c9/b6/c3c9b62b3c711f716244dfbfc792452e.jpg);
+  -webkit-background-clip: text;
+  background-position: center;
+  overflow: hidden;
+  color: transparent;
+  font-size: 120px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: none;
+  transform: translate(-50%, -50%) scale(1);
+}/*# sourceMappingURL=style.css.map */
